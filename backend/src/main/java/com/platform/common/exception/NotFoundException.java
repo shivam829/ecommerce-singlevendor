@@ -1,0 +1,10 @@
+// ============================================
+// NotFoundException.java (create this file too)
+// ============================================
+package com.platform.common.exception;
+
+public class NotFoundException extends RuntimeException {
+    public NotFoundException(String message) {
+        super(message);
+    }
+}

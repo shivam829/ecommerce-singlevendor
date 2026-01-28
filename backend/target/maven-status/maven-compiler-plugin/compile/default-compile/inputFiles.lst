@@ -1,0 +1,13 @@
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\common\exception\NotFoundException.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\EcommerceApplication.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\auth\service\AuthService.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\auth\controller\AuthController.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\common\config\SecurityConfig.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\auth\dto\RegisterRequest.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\auth\repository\UserRepository.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\auth\dto\LoginRequest.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\common\dto\ApiResponse.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\auth\dto\AuthResponse.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\auth\entity\User.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\auth\entity\UserRole.java
+D:\SHIVAM\ecommerce\backend\src\main\java\com\platform\common\exception\BadRequestException.java

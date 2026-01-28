@@ -1,0 +1,16 @@
+com\platform\EcommerceApplication.class
+com\platform\auth\entity\User.class
+com\platform\auth\entity\User$UserBuilder.class
+com\platform\common\config\SecurityConfig.class
+com\platform\auth\repository\UserRepository.class
+com\platform\common\dto\ApiResponse$ApiResponseBuilder.class
+com\platform\auth\dto\AuthResponse.class
+com\platform\common\dto\ApiResponse.class
+com\platform\auth\dto\LoginRequest.class
+com\platform\common\exception\BadRequestException.class
+com\platform\auth\entity\UserRole.class
+com\platform\auth\dto\RegisterRequest.class
+com\platform\auth\controller\AuthController.class
+com\platform\common\exception\NotFoundException.class
+com\platform\auth\dto\AuthResponse$AuthResponseBuilder.class
+com\platform\auth\service\AuthService.class
